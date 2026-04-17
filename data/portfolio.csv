@@ -1,0 +1,22 @@
+ticker,name_jp,name_en,sector,broker,account_type,shares,avg_cost_jpy,current_price_jpy,market_value_jpy,unrealized_pnl_jpy,return_pct,first_buy_date,notes
+7974.T,任天堂,Nintendo,Gaming,unknown,unknown,93,8873.40,8681.19,806754,-26246,-2.16,,股数反算(评价额/当前价)，需核对
+6758.T,ソニーグループ,Sony Group,Electronics,unknown,unknown,103,3537.87,3445.14,356510,-13490,-2.62,,股数反算(评价额/当前价)，需核对
+4452.T,花王,Kao,Consumer,unknown,unknown,118,6723.85,6106.38,719068,-80932,-9.18,,股数反算(评价额/当前价)，需核对
+4755.T,楽天グループ,Rakuten Group,Internet,unknown,unknown,65,837.29,844.41,54910,-90,0.85,,股数反算(评价额/当前价)，需核对
+4661.T,オリエンタルランド,Oriental Land,Entertainment,unknown,unknown,155,2835.22,2646.67,409268,-33732,-6.65,,股数反算(评价额/当前价)，需核对
+4911.T,資生堂,Shiseido,Consumer,unknown,unknown,209,2846.09,3121.53,651310,51310,9.67,,股数反算(评价额/当前价)，需核对
+5332.T,TOTO,TOTO,Building,unknown,unknown,65,4871.97,5586.80,365290,43421,14.67,,股数反算(评价额/当前价)，需核对
+9984.T,ソフトバンクグループ,SoftBank Group,Internet,unknown,unknown,61,3925.46,4569.74,276550,36550,16.41,,股数反算(评价额/当前价)，需核对
+2802.T,味の素,Ajinomoto,Consumer,unknown,unknown,169,3878.47,4635.06,785497,121469,19.50,,股数反算(评价额/当前价)，需核对
+2897.T,日清食品HD,Nissin Foods HD,Consumer,unknown,unknown,17,2924.05,3003.45,50830,830,2.71,,股数反算(评价额/当前价)，需核对
+3659.T,ネクソン,NEXON,Gaming,unknown,unknown,59,3682.70,2816.52,166552,-53448,-23.52,,股数反算(评价额/当前价)，需核对
+4901.T,富士フイルムHD,Fujifilm HD,Electronics,unknown,unknown,100,3269.27,3205.95,320288,-9712,-1.93,,股数反算(评价额/当前价)，需核对
+6762.T,TDK,TDK,Electronics,unknown,unknown,22,2234.62,2637.63,58408,8408,18.03,,股数反算(评价额/当前价)，需核对
+6971.T,京セラ,Kyocera,Electronics,unknown,unknown,87,2282.97,2715.01,235439,35439,18.92,,股数反算(评价额/当前价)，需核对
+8001.T,伊藤忠商事,Itochu,Trading,unknown,unknown,244,2232.49,1989.40,485111,-64889,-10.88,,股数反算(评价额/当前价)，需核对
+8053.T,住友商事,Sumitomo Corp,Trading,unknown,unknown,119,5764.68,6048.09,721145,26654,4.91,,股数反算(评价额/当前价)，需核对
+8058.T,三菱商事,Mitsubishi Corp,Trading,unknown,unknown,8,5008.92,5007.92,39587,-413,-0.01,,股数反算(评价额/当前价)，需核对
+8267.T,イオン,AEON,Retail,unknown,unknown,90,2227.71,1719.06,155045,-47955,-22.83,,股数反算(评价额/当前价)，需核对
+9201.T,日本航空,Japan Airlines,Airlines,unknown,unknown,142,2857.02,2558.23,363398,-46602,-10.45,,股数反算(评价额/当前价)，需核对
+9202.T,ANAホールディングス,ANA Holdings,Airlines,unknown,unknown,100,2984.35,2847.67,283362,-16638,-4.57,,股数反算(评价额/当前价)，需核对
+7752.T,リコー,Ricoh,Electronics,unknown,unknown,99,1454.74,1421.07,141152,-4848,-2.31,,股数反算(评价额/当前价)，需核对
